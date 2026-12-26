@@ -566,6 +566,11 @@
             .urgence-actions > a { width: 100%; }
         }
         @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+
+        .service-content > .service-prix { margin-top: 14px; font-size: 1rem; line-height: 1.4; color: var(--text); }
+        .service-prix strong { font-size: 1.1875rem; font-weight: 700; color: var(--primary); white-space: nowrap; }
+        .service-prix span { display: block; margin-top: 2px; font-size: .9375rem; color: var(--text-light); }
+        .prix-note { margin-top: 24px; max-width: 78ch; font-size: .9688rem; line-height: 1.55; color: var(--text-light); }
     </style>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\?*"}}]},"eagerness":"moderate"}]}
@@ -977,6 +982,7 @@
                     <div class="service-content">
                         <h3><a href="debouchage-canalisation/">Débouchage Canalisation</a></h3>
                         <p>Débouchage rapide de canalisations, éviers, WC et douches bouchés, sans produits agressifs.</p>
+                        <p class="service-prix">À partir de <strong>120 € TTC</strong><span>Débouchage d'un WC ou d'une évacuation</span></p>
                         <ul class="service-features">
                             <li>
                                 Intervention immédiate
@@ -1009,6 +1015,7 @@
                     <div class="service-content">
                         <h3><a href="curage-inspection-camera/">Curage &amp; Inspection Caméra</a></h3>
                         <p>Nettoyage haute pression du réseau et inspection vidéo pour localiser précisément l'obstruction ou la fissure, rapport détaillé pour votre assurance.</p>
+                        <p class="service-prix">À partir de <strong>180 € TTC</strong><span>Curage ou passage de caméra sur une conduite accessible</span></p>
                         <ul class="service-features">
                             <li>
                                 Curage haute pression
@@ -1041,6 +1048,7 @@
                     <div class="service-content">
                         <h3><a href="vidange-fosse-septique/">Vidange Fosse Septique</a></h3>
                         <p>Vidange et entretien de fosse septique, fosse toutes eaux et bac à graisse, conforme aux normes SPANC.</p>
+                        <p class="service-prix">À partir de <strong>180 € TTC</strong><span>Vidange d'une petite fosse accessible</span></p>
                         <ul class="service-features">
                             <li>
                                 Toutes installations
@@ -1073,6 +1081,7 @@
                     <div class="service-content">
                         <h3><a href="refoulement-egout/">Refoulement d'Égout</a></h3>
                         <p>Débordement, refoulement ou mauvaises odeurs d'égout : intervention immédiate pour sécuriser votre logement.</p>
+                        <p class="service-prix">À partir de <strong>180 € TTC</strong><span>Déblocage d'un refoulement simple</span></p>
                         <ul class="service-features">
                             <li>
                                 Intervention immédiate
@@ -1105,6 +1114,7 @@
                     <div class="service-content">
                         <h3><a href="assainissement-pour-commerces/">Assainissement Commercial</a></h3>
                         <p>Solutions d'assainissement pour commerces, restaurants, copropriétés et locaux professionnels, intervention prioritaire 7j/7.</p>
+                        <p class="service-prix">À partir de <strong>160 € TTC</strong><span>Vidange d'un petit bac à graisse</span></p>
                         <ul class="service-features">
                             <li>
                                 Solutions adaptées
@@ -1137,6 +1147,7 @@
                     <div class="service-content">
                         <h3><a href="raccordement-tout-a-l-egout/">Raccordement Tout-à-l'égout</a></h3>
                         <p>Mise en conformité et raccordement au réseau collectif d'assainissement, dossier technique fourni.</p>
+                        <p class="service-prix">À partir de <strong>2 400 € TTC</strong><span>Raccordement court, sans obstacle</span></p>
                         <ul class="service-features">
                             <li>
                                 Dossier technique fourni
@@ -1157,6 +1168,7 @@
                     </div>
                 </div>
             </div>
+            <p class="prix-note">Prix de départ, en journée et en semaine. L'horaire, la distance, l'accès et les pièces peuvent le faire monter. Le prix exact vous est annoncé avant le début du travail.</p>
         </div>
     </section>
 
