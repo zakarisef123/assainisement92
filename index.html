@@ -16,6 +16,7 @@
     <title>Atlas Artisans | Assainissement Hauts-de-Seine (92) 24h/24 - Dépannage Urgent</title>
     <meta name="description" content="Atlas Artisans, spécialiste assainissement dans les Hauts-de-Seine (92) agréé assurances. Dépannage 24/7, débouchage canalisation, curage, vidange fosse septique, urgence assainissement. Intervention garantie en 30 minutes maximum.">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://assainissement92.atlas-artisans.com/">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18421007608"></script>
@@ -540,7 +541,35 @@
             .marquee { animation: none; }
             .marquee-container { overflow-x: auto; }
         }
+            /* URGENCE SUR L'ACCUEIL */
+        .urgence-accueil { padding-block: var(--section); background: var(--bg-alt); }
+        .urgence-gestes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: clamp(28px, 4vw, 48px); }
+        .urgence-geste { display: flex; flex-direction: column; padding: 24px; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; color: var(--text-light); transition: border-color .18s; }
+        .urgence-geste h3 { font-size: 1.1875rem; color: var(--primary); }
+        .urgence-geste p { margin: 10px 0 18px; }
+        .urgence-geste span { margin-top: auto; font-weight: 650; color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+        .urgence-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+        .danger { padding: 18px 22px; border-left: 4px solid #b42318; border-radius: 0 var(--radius-btn) var(--radius-btn) 0; background: #fdf0ee; color: #6f1a12; }
+        .urgence-accueil .danger { margin-top: 24px; max-width: 86ch; }
+        .danger strong { display: block; margin-bottom: 4px; }
+        .service-content h3 a { display: block; padding-block: 8px; margin-block: -8px; }
+        .service-actions { display: grid; gap: 4px; }
+        .lien-detail { display: flex; align-items: center; justify-content: center; min-height: 44px; font-weight: 650; color: var(--primary); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+        @media (hover: hover) {
+            .urgence-geste:hover { border-color: var(--primary); }
+            .service-content h3 a:hover, .lien-detail:hover { color: var(--accent-ink); }
+        }
+        @media (max-width: 1099px) { .urgence-gestes { grid-template-columns: 1fr 1fr; } }
+        @media (max-width: 639px) {
+            .urgence-gestes { grid-template-columns: 1fr; gap: 12px; }
+            .urgence-geste { padding: 20px; }
+            .urgence-actions > a { width: 100%; }
+        }
+        @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
     </style>
+    <script type="speculationrules">
+    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\?*"}}]},"eagerness":"moderate"}]}
+    </script>
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -588,6 +617,7 @@
                 <nav class="main-nav">
                     <a href="#services">Services</a>
                     <a href="#processus">Intervention</a>
+                    <a href="urgence-assainissement/">Urgence</a>
                     <a href="#zones">Zones</a>
                     <a href="#realisations">Réalisations</a>
                     <a href="#faq">FAQ</a>
@@ -626,6 +656,7 @@
         </button>
         <a href="#services">Services</a>
         <a href="#processus">Intervention</a>
+        <a href="urgence-assainissement/">Urgence</a>
         <a href="#zones">Zones</a>
         <a href="#realisations">Réalisations</a>
         <a href="#faq">FAQ</a>
@@ -750,6 +781,47 @@
         </svg>
         Artisan disponible à proximité - Intervention garantie en 30 minutes maximum, où que vous soyez
     </div>
+
+    <!-- URGENCE -->
+    <section class="urgence-accueil" id="urgence">
+        <div class="container">
+            <h2 class="section-title">Une urgence ? Les bons gestes d'abord</h2>
+            <p class="section-subtitle">Choisissez votre situation, ou appelez directement. La ligne est ouverte jour et nuit.</p>
+            <div class="urgence-gestes">
+                <a href="urgence-assainissement/#des-eaux-usees-remontent" class="urgence-geste">
+                    <h3>Des eaux usées remontent</h3>
+                    <p>Arrêtez toute utilisation d'eau, y compris la machine à laver.</p>
+                    <span>Que faire en attendant</span>
+                </a>
+                <a href="urgence-assainissement/#toute-la-maison-s-evacue-mal" class="urgence-geste">
+                    <h3>Toute la maison s'évacue mal</h3>
+                    <p>Vérifiez si le regard extérieur est plein.</p>
+                    <span>Que faire en attendant</span>
+                </a>
+                <a href="urgence-assainissement/#la-fosse-deborde" class="urgence-geste">
+                    <h3>La fosse déborde</h3>
+                    <p>Limitez l'eau au strict minimum et balisez la zone.</p>
+                    <span>Que faire en attendant</span>
+                </a>
+                <a href="urgence-assainissement/#forte-odeur-d-egout" class="urgence-geste">
+                    <h3>Forte odeur d'égout</h3>
+                    <p>Aérez et versez de l'eau dans les siphons peu utilisés.</p>
+                    <span>Que faire en attendant</span>
+                </a>
+            </div>
+            <div class="urgence-actions">
+                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-primary">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    07 56 96 27 46
+                </a>
+                <a href="urgence-assainissement/" class="btn-outline-dark">Voir la page urgence</a>
+            </div>
+            <div class="danger"><strong>Danger immédiat ?</strong>Ne descendez jamais dans une fosse ou un regard, même pour quelques secondes : les gaz peuvent faire perdre connaissance. Si une personne est tombée ou a fait un malaise, composez le 18 ou le 112 sans descendre la chercher.</div>
+        </div>
+    </section>
+
 
     <!-- STATS -->
     <section class="stats-section">
@@ -903,7 +975,7 @@
                         <div class="service-badge">SOS URGENT</div>
                     </div>
                     <div class="service-content">
-                        <h3>Débouchage Canalisation</h3>
+                        <h3><a href="debouchage-canalisation/">Débouchage Canalisation</a></h3>
                         <p>Débouchage rapide de canalisations, éviers, WC et douches bouchés, sans produits agressifs.</p>
                         <ul class="service-features">
                             <li>
@@ -920,6 +992,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="debouchage-canalisation/" class="lien-detail" aria-label="En savoir plus : Débouchage de canalisation">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -934,7 +1007,7 @@
                         <div class="service-badge service-badge-alt">DIAGNOSTIC VIDÉO</div>
                     </div>
                     <div class="service-content">
-                        <h3>Curage &amp; Inspection Caméra</h3>
+                        <h3><a href="curage-inspection-camera/">Curage &amp; Inspection Caméra</a></h3>
                         <p>Nettoyage haute pression du réseau et inspection vidéo pour localiser précisément l'obstruction ou la fissure, rapport détaillé pour votre assurance.</p>
                         <ul class="service-features">
                             <li>
@@ -951,6 +1024,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="curage-inspection-camera/" class="lien-detail" aria-label="En savoir plus : Curage et inspection caméra">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -965,7 +1039,7 @@
                         <div class="service-badge">DEVIS GRATUIT</div>
                     </div>
                     <div class="service-content">
-                        <h3>Vidange Fosse Septique</h3>
+                        <h3><a href="vidange-fosse-septique/">Vidange Fosse Septique</a></h3>
                         <p>Vidange et entretien de fosse septique, fosse toutes eaux et bac à graisse, conforme aux normes SPANC.</p>
                         <ul class="service-features">
                             <li>
@@ -982,6 +1056,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="vidange-fosse-septique/" class="lien-detail" aria-label="En savoir plus : Vidange de fosse septique">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -996,7 +1071,7 @@
                         <div class="service-badge service-badge-alt">URGENCE 24H</div>
                     </div>
                     <div class="service-content">
-                        <h3>Refoulement d'Égout</h3>
+                        <h3><a href="refoulement-egout/">Refoulement d'Égout</a></h3>
                         <p>Débordement, refoulement ou mauvaises odeurs d'égout : intervention immédiate pour sécuriser votre logement.</p>
                         <ul class="service-features">
                             <li>
@@ -1013,6 +1088,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="refoulement-egout/" class="lien-detail" aria-label="En savoir plus : Refoulement d'égout">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -1027,7 +1103,7 @@
                         <div class="service-badge service-badge-blue">COMMERCES</div>
                     </div>
                     <div class="service-content">
-                        <h3>Assainissement Commercial</h3>
+                        <h3><a href="assainissement-pour-commerces/">Assainissement Commercial</a></h3>
                         <p>Solutions d'assainissement pour commerces, restaurants, copropriétés et locaux professionnels, intervention prioritaire 7j/7.</p>
                         <ul class="service-features">
                             <li>
@@ -1044,6 +1120,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="assainissement-pour-commerces/" class="lien-detail" aria-label="En savoir plus : Assainissement pour commerces et copropriétés">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -1058,7 +1135,7 @@
                         <div class="service-badge">DEVIS GRATUIT</div>
                     </div>
                     <div class="service-content">
-                        <h3>Raccordement Tout-à-l'égout</h3>
+                        <h3><a href="raccordement-tout-a-l-egout/">Raccordement Tout-à-l'égout</a></h3>
                         <p>Mise en conformité et raccordement au réseau collectif d'assainissement, dossier technique fourni.</p>
                         <ul class="service-features">
                             <li>
@@ -1075,6 +1152,7 @@
                             <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="btn-service">
                                 Appeler maintenant
                             </a>
+                            <a href="raccordement-tout-a-l-egout/" class="lien-detail" aria-label="En savoir plus : Raccordement au tout-à-l'égout">En savoir plus</a>
                         </div>
                     </div>
                 </div>
@@ -1185,27 +1263,27 @@
                     <span class="zone-dept">92</span>
                     <span class="zone-city">Hauts-de-Seine (tout le 92)</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="assainissement-nanterre/" class="zone-card">
                     <span class="zone-dept">92</span>
                     <span class="zone-city">Nanterre</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="assainissement-boulogne-billancourt/" class="zone-card">
                     <span class="zone-dept">92</span>
                     <span class="zone-city">Boulogne-Billancourt</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="assainissement-courbevoie/" class="zone-card">
                     <span class="zone-dept">92</span>
                     <span class="zone-city">Courbevoie</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="assainissement-colombes/" class="zone-card">
                     <span class="zone-dept">92</span>
                     <span class="zone-city">Colombes</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="assainissement-asnieres-sur-seine/" class="zone-card">
                     <span class="zone-dept">92</span>
                     <span class="zone-city">Asnières-sur-Seine</span>
                 </a>
-                <a href="tel:0756962746" onclick="return gtag_report_conversion('tel:0756962746');" class="zone-card">
+                <a href="assainissement-rueil-malmaison/" class="zone-card">
                     <span class="zone-dept">92</span>
                     <span class="zone-city">Rueil-Malmaison</span>
                 </a>
@@ -1459,11 +1537,13 @@
                         </svg>
                         Nos Services
                     </h4>
-                    <a href="#services">Débouchage canalisation</a>
-                    <a href="#services">Curage &amp; inspection caméra</a>
-                    <a href="#services">Vidange fosse septique</a>
-                    <a href="#services">Raccordement tout-à-l'égout</a>
-                    <a href="#services">Assainissement commercial</a>
+                    <a href="urgence-assainissement/">Urgence 24h/24</a>
+                    <a href="debouchage-canalisation/">Débouchage de canalisation</a>
+                    <a href="curage-inspection-camera/">Curage et inspection caméra</a>
+                    <a href="vidange-fosse-septique/">Vidange de fosse septique</a>
+                    <a href="refoulement-egout/">Refoulement d'égout</a>
+                    <a href="assainissement-pour-commerces/">Assainissement pour commerces et copropriétés</a>
+                    <a href="raccordement-tout-a-l-egout/">Raccordement au tout-à-l'égout</a>
                 </div>
                 <div class="footer-section">
                     <h4>
